@@ -1,0 +1,22 @@
+// Version: 1.0.0
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type TodoId__898537139 = Nat;
+type Todo__158924731 =
+  {
+    completed : Bool;
+    createdAt : Int;
+    description : ?Text;
+    id : TodoId__898537139;
+    title : Text;
+    updatedAt : Int
+  };
+actor {
+  stable counter : [var Nat];
+  stable todos :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Todo__158924731]];
+      var elementIndex : Nat__490723111
+    }
+};

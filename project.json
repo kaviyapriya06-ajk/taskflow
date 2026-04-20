@@ -1,0 +1,20 @@
+{
+  "overview": "A clean, responsive To-Do List web app where users can create, manage, and track tasks with filters and persistent storage.",
+  "features": [
+    "Create tasks with title and optional description",
+    "Mark tasks as complete or incomplete",
+    "Edit existing tasks",
+    "Delete tasks",
+    "Filter by All, Active, or Completed",
+    "Tasks persist across browser sessions"
+  ],
+  "category": "productivity",
+  "tags": [
+    "todo",
+    "tasks",
+    "productivity",
+    "list",
+    "organize"
+  ],
+  "last_updated": "2026-04-20T15:32:01.236Z"
+}

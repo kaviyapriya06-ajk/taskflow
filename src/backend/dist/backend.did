@@ -1,0 +1,29 @@
+type UpdateTodoRequest = 
+ record {
+   description: opt text;
+   id: TodoId;
+   title: text;
+ };
+type TodoId = nat;
+type Todo = 
+ record {
+   completed: bool;
+   createdAt: int;
+   description: opt text;
+   id: TodoId;
+   title: text;
+   updatedAt: int;
+ };
+type CreateTodoRequest = 
+ record {
+   description: opt text;
+   title: text;
+ };
+service : {
+  createTodo: (req: CreateTodoRequest) -> (Todo);
+  deleteTodo: (id: TodoId) -> (bool);
+  getTodo: (id: TodoId) -> (opt Todo) query;
+  listTodos: () -> (vec Todo) query;
+  toggleTodo: (id: TodoId) -> (bool);
+  updateTodo: (req: UpdateTodoRequest) -> (bool);
+}
